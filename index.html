@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeanWay - اكتشف قهوتك المثالية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>BeanWay</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                <li><a href="quiz.html"><i class="fas fa-question-circle"></i> اختبار القهوة</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">اكتشف عالم القهوة الفاخرة</h1>
+            <p class="hero-subtitle">رحلة استثنائية لاكتشاف البن المثالي لك</p>
+            <a href="quiz.html" class="cta-button">
+                <i class="fas fa-play-circle"></i>
+                ابدأ الاختبار الآن
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا نحن؟</h2>
+                <p>نقدم لك تجربة فريدة لاكتشاف القهوة المثالية</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>اختبار ذكي</h3>
+                    <p>نظام ذكي يحلل تفضيلاتك ويقترح البن الأنسب لذوقك</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>حبوب عالمية</h3>
+                    <p>أفضل أنواع البن من مختلف أنحاء العالم</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>قصص فريدة</h3>
+                    <p>تعرف على قصة كل نوع من البن ومصدره</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>جودة فاخرة</h3>
+                    <p>نختار لك الحبوب الممتازة ذات الجودة العالية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="coffee-collection">
+        <div class="container">
+            <div class="section-header">
+                <h2>مجموعتنا المميزة</h2>
+                <p>اكتشف أفضل أنواع القهوة من حول العالم</p>
+            </div>
+            <div class="coffee-grid" id="coffeeGrid">
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>هل أنت مستعد لاكتشاف قهوتك المثالية؟</h2>
+                <p>أجب على بعض الأسئلة البسيطة وسنساعدك في العثور على البن الأنسب لك</p>
+                <a href="quiz.html" class="cta-button-secondary">
+                    <i class="fas fa-arrow-left"></i>
+                    ابدأ الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-coffee"></i> عالم القهوة</h3>
+                    <p>وجهتك لاكتشاف أفضل أنواع القهوة في العالم</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="quiz.html">اختبار القهوة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 عالم القهوة. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="coffeeData.js"></script>
+    <script src="uiEffects.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const coffeeGrid = document.getElementById('coffeeGrid');
+            const displayCoffees = coffeeDatabase.slice(0, 6);
+
+            displayCoffees.forEach(coffee => {
+                const card = document.createElement('div');
+                card.className = 'coffee-card';
+                card.innerHTML = `
+                    <div class="coffee-image" style="background-image: url('${coffee.image}')"></div>
+                    <div class="coffee-info">
+                        <h3>${coffee.name}</h3>
+                        <p class="origin"><i class="fas fa-map-marker-alt"></i> ${coffee.origin}</p>
+                        <p class="description">${coffee.shortDescription}</p>
+                        <div class="tags">
+                            ${coffee.flavors.slice(0, 2).map(flavor => `<span class="tag">${flavor}</span>`).join('')}
+                        </div>
+                        <a href="coffee-details.html?id=${coffee.id}" class="details-link">
+                            <i class="fas fa-arrow-left"></i>
+                            اكتشف المزيد
+                        </a>
+                    </div>
+                `;
+                coffeeGrid.appendChild(card);
+            });
+        });
+    </script>
+</body>
+</html>

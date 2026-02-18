@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار القهوة | BeanWay</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>BeanWay</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                <li><a href="quiz.html" class="active"><i class="fas fa-question-circle"></i> اختبار القهوة</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+            </ul>
+            <div class="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="quiz-container">
+        <div class="container">
+            <div class="quiz-wrapper">
+                <div class="quiz-header">
+                    <h1><i class="fas fa-coffee"></i> اكتشف قهوتك المثالية</h1>
+                    <p>أجب على الأسئلة التالية لنساعدك في اختيار البن الأنسب لذوقك</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressBar"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span id="currentQuestion">1</span> من <span id="totalQuestions">8</span>
+                    </div>
+                </div>
+
+                <div class="quiz-content" id="quizContent">
+                    <div class="question-container" id="questionContainer">
+                    </div>
+                </div>
+
+                <div class="quiz-navigation">
+                    <button class="nav-button" id="prevBtn" disabled>
+                        <i class="fas fa-arrow-right"></i>
+                        السابق
+                    </button>
+                    <button class="nav-button primary" id="nextBtn" disabled>
+                        التالي
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-coffee"></i> عالم القهوة</h3>
+                    <p>وجهتك لاكتشاف أفضل أنواع القهوة في العالم</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="quiz.html">اختبار القهوة</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 عالم القهوة. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="questionsData.js"></script>
+    <script src="coffeeData.js"></script>
+    <script src="storage.js"></script>
+    <script src="quiz.js"></script>
+    <script src="uiEffects.js"></script>
+</body>
+</html>
